@@ -1,5 +1,9 @@
 .vercel
 scratch/
 .agents/
+.unlazy/
+node_modules/
+package-lock.json
 ORIGINAL_REQUEST.md
+_HANDOFF_VIRADA_ANTIGRAVITY_*.md
 tests/screenshots_ux_audit/

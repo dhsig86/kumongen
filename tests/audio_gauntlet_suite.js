@@ -8,7 +8,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
-const projectRoot = 'c:\\Users\\drdhs\\OneDrive\\Documentos\\mathbook-main';
+const projectRoot = path.resolve(__dirname, '..');
 
 const mimeTypes = {
     '.html': 'text/html; charset=utf-8',

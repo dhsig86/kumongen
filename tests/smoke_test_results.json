@@ -151,7 +151,7 @@
     {
       "status": "PASS",
       "message": "Sync Papel↔Tablet: palavra extra personalizada aparece com prioridade no Tablet Player sem vazamento I2",
-      "details": "{\"ok\":true,\"count\":10,\"words\":[\"TO\",\"PLANET\",\"CLOUDY\",\"ROBOT\",\"SEE\",\"ON\"]}"
+      "details": "{\"ok\":true,\"count\":10,\"words\":[\"THE\",\"ZEBRA\",\"IT\",\"CLOUDY\",\"PLANET\",\"WE\"]}"
     },
     {
       "status": "PASS",
@@ -207,10 +207,10 @@
   "consoleErrors": [],
   "networkErrors": [],
   "pageTimings": {
-    "index.html": 148,
-    "matematica.html": 99,
-    "portugues.html": 66,
-    "ingles.html": 52,
-    "tablet.html": 164
+    "index.html": 195,
+    "matematica.html": 78,
+    "portugues.html": 53,
+    "ingles.html": 44,
+    "tablet.html": 123
   }
 }

@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-23T02:35:17.787Z",
+  "timestamp": "2026-12-02T21:27:42.109Z",
   "environment": {
     "nodeVersion": "v24.15.0",
     "platform": "win32",
@@ -16,18 +16,18 @@
       "d4_concrete": 0.15,
       "d5_variability": 0.15
     },
-    "outputJsonPath": "C:\\Users\\drdhs\\OneDrive\\Documentos\\mathbook-main\\tests\\content_quality_audit_results.json",
-    "projectRoot": "C:\\Users\\drdhs\\OneDrive\\Documentos\\mathbook-main"
+    "outputJsonPath": "C:\\dev\\mathbook-main\\tests\\content_quality_audit_results.json",
+    "projectRoot": "C:\\dev\\mathbook-main"
   },
   "summary": {
     "totalLevels": 25,
     "passedLevels": 25,
     "failedLevels": 0,
-    "averageScore": 99.4,
+    "averageScore": 99.5,
     "totalStagesAudited": 132,
     "stageFailuresCount": 0,
     "overallStatus": "PASS",
-    "durationMs": 52
+    "durationMs": 44
   },
   "stageAudit": {
     "totalStagesAudited": 132,
@@ -37,7 +37,7 @@
     "matematica": {
       "levelsCount": 10,
       "passedCount": 10,
-      "averageScore": 99.3,
+      "averageScore": 99.4,
       "status": "PASS"
     },
     "portugues": {
@@ -102,8 +102,8 @@
         "weighted": 99.3
       },
       "metrics": {
-        "entropy": 0.874,
-        "uniqueCount": 8,
+        "entropy": 0.961,
+        "uniqueCount": 9,
         "consecDuplicates": 0
       },
       "weakestDimension": {
@@ -218,12 +218,12 @@
         "d2_kumon": 100,
         "d3_correctness": 100,
         "d4_concrete": 95,
-        "d5_variability": 95,
-        "weighted": 98.5
+        "d5_variability": 100,
+        "weighted": 99.3
       },
       "metrics": {
-        "entropy": 0.821,
-        "uniqueCount": 7,
+        "entropy": 0.936,
+        "uniqueCount": 9,
         "consecDuplicates": 0
       },
       "weakestDimension": {
@@ -308,12 +308,12 @@
         "d2_kumon": 100,
         "d3_correctness": 100,
         "d4_concrete": 95,
-        "d5_variability": 95,
-        "weighted": 98.5
+        "d5_variability": 100,
+        "weighted": 99.3
       },
       "metrics": {
-        "entropy": 0.844,
-        "uniqueCount": 8,
+        "entropy": 0.91,
+        "uniqueCount": 9,
         "consecDuplicates": 2
       },
       "weakestDimension": {
@@ -372,8 +372,8 @@
         "weighted": 99.7
       },
       "metrics": {
-        "entropy": 0.907,
-        "uniqueCount": 16,
+        "entropy": 0.931,
+        "uniqueCount": 17,
         "consecDuplicates": 0
       },
       "weakestDimension": {
@@ -402,8 +402,8 @@
         "weighted": 99.7
       },
       "metrics": {
-        "entropy": 0.954,
-        "uniqueCount": 18,
+        "entropy": 0.977,
+        "uniqueCount": 19,
         "consecDuplicates": 0
       },
       "weakestDimension": {
@@ -522,8 +522,8 @@
         "weighted": 99.7
       },
       "metrics": {
-        "entropy": 0.861,
-        "uniqueCount": 14,
+        "entropy": 0.907,
+        "uniqueCount": 16,
         "consecDuplicates": 0
       },
       "weakestDimension": {
@@ -612,8 +612,8 @@
         "weighted": 99.7
       },
       "metrics": {
-        "entropy": 0.884,
-        "uniqueCount": 15,
+        "entropy": 0.907,
+        "uniqueCount": 16,
         "consecDuplicates": 0
       },
       "weakestDimension": {
